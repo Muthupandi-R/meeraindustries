@@ -351,12 +351,12 @@ const FAQ = (() => {
  */
 const ProcessTabs = (() => {
   const processImages = [
-    'assets/images/manufacturing-process.png',
-    'assets/images/manufacturing-process.png',
-    'assets/images/manufacturing-process.png',
-    'assets/images/manufacturing-process.png',
-    'assets/images/manufacturing-process.png',
-    'assets/images/manufacturing-process.png',
+    'manufacturing-process.png',
+    'manufacturing-process.png',
+    'manufacturing-process.png',
+    'manufacturing-process.png',
+    'manufacturing-process.png',
+    'manufacturing-process.png',
   ];
 
   function setActiveStep(index) {
